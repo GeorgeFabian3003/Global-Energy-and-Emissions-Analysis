@@ -1,0 +1,16 @@
+name,passed,n_issues,message
+no_duplicates,True,0,0 duplicate area-year-source rows
+valid_iso_codes,True,0,"missing=0, wrong length=0, codes with >1 name=0, names with >1 code=0"
+regions_have_no_iso_code,True,0,0 region rows carry an ISO code
+fossil_plus_clean_equals_total,True,0,0 of 5910 country-years differ by more than 0.05 TWh (max gap 0.001 TWh)
+renewables_plus_nuclear_equals_clean,True,0,0 of 5453 country-years differ by more than 0.05 TWh (max gap 0.001 TWh)
+solar_plus_wind_equals_wind_and_solar,True,0,0 of 5637 country-years differ by more than 0.05 TWh (max gap 0.001 TWh)
+demand_equals_generation_plus_imports,True,0,0 of 5556 country-years differ by more than 0.05 TWh (max gap 0.001)
+countries_sum_close_to_world,True,0,accepted gap 1.0%; years above: 0; max gap 0.36% (2024: -0.36%)
+shares_between_0_and_100,True,0,0 mix-share values outside 0-100.5; 223 values of 100.01-100.5 are rounding on tiny bases. Demand/Net imports shares excluded (relative to generation).
+no_negative_generation,True,0,0 negative generation rows (Net imports excluded: negatives there are valid)
+intensity_plausible,True,0,0 total-generation intensities outside 0-1500 gCO2e/kWh (max 1307)
+no_extreme_jumps,False,1,1 country-years with total generation change above 200% (base >= 10 TWh): Germany 1990. Probable series break (e.g. German reunification 1990): do not use as a growth rate.
+no_sudden_drop_to_zero,True,0,0 country-years where generation drops from >1 TWh to 0
+coverage_flagged,True,16,"16 years have fewer than 100 countries with total generation: 1985-1999 and 2025. 2024: 194 countries, 2025: 95 (provisional). Use balanced samples for long trends."
+membership_flags_constant_over_time,True,0,"flags never change within a country => they are CURRENT membership, not historical"

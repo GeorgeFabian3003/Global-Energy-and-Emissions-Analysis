@@ -1,0 +1,7 @@
+share,n,max_abs_diff_pp,pct_within_0.1pp,max_diff_pp_countries_ge_1twh
+renewable_share,5910,0.714,99.44,0.0342
+fossil_share,5917,3.893,97.72,0.044
+clean_share,5910,0.714,99.44,0.0342
+solar_share,5849,0.714,99.74,0.009
+wind_share,5659,0.147,99.98,0.0111
+hydro_share,5816,0.274,99.79,0.0253

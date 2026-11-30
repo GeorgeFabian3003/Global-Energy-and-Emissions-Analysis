@@ -1,0 +1,22 @@
+metric,value,source_in_code
+Countries >= 1 TWh with renewable share >= 99.5% (2024),8.0,snapshot filter
+World total generation 2024 (TWh),31120.86,"group_year[World, 2024].total_generation"
+World total generation 2000 (TWh),15325.28,"group_year[World, 2000].total_generation"
+World fossil share 2024 (%),59.27,fossil / total_generation
+World renewable share 2024 (%),31.81,renewables / total_generation
+World renewable share 2000 (%),18.71,renewables / total_generation
+World clean share 2024 (%),40.73,clean / total_generation
+World coal share of generation 2024 (%),34.21,coal / total_generation
+World solar share 2024 (%),7.09,solar / total_generation
+World wind share 2024 (%),8.05,wind / total_generation
+World electricity emissions 2024 (MtCO2e),14701.76,"Total generation row, emissions_mtco2e"
+World emissions intensity 2024 (gCO2e/kWh),472.41,"Total generation row, intensity"
+Africa total generation 2024 (TWh),974.9,"group_year[Africa, 2024]"
+Africa renewable share 2024 (%),25.77,renewables / total_generation
+Africa fossil share 2024 (%),73.43,fossil / total_generation
+Top-10 generators' share of country total 2024 (%),70.26,snapshot top 10 / sum of countries
+Countries with 2024 total generation,194.0,snapshot rows
+World coal emissions 2024 (MtCO2e),9626.45,"Coal row, emissions_mtco2e"
+Coal share of world emissions 2024 (%),65.48,coal / sum of individual sources
+Coal is the largest emitting source (1=yes),1.0,idxmax of emissions by source
+World solar capacity 2024 (GW),1880.37,"Solar row, capacity_gw"

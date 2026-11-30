@@ -1,0 +1,8 @@
+scenario,n_countries,spearman_vs_baseline,top10_overlap
+weights: equal,159,1.0,10
+weights: level_heavy,159,0.9845350052246605,3
+weights: growth_heavy,159,0.9512882519779071,7
+weights: carbon_heavy,159,0.9841976414390208,4
+window: 10 years,159,0.9824511121062847,6
+min size: 5 TWh,130,0.9995493404914251,9
+min size: 10 TWh,108,0.9983756259147285,9

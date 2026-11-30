@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.pyc
+.DS_Store
+# Large/rebuildable layers (recreate with: python run_pipeline.py)
+data/processed/
+data/analytical/country_year.csv
+outputs/powerbi/
+data/analytical/country_year_enriched.csv

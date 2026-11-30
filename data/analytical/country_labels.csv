@@ -1,0 +1,210 @@
+iso_3_code,area,continent,ember_region,eu_member,oecd_member,g20_member,g7_member,asean_member
+AFG,Afghanistan,Asia,Asia,False,False,False,False,False
+ALB,Albania,Europe,Europe,False,False,False,False,False
+DZA,Algeria,Africa,Africa,False,False,False,False,False
+ASM,American Samoa,Oceania,Oceania,False,False,False,False,False
+AGO,Angola,Africa,Africa,False,False,False,False,False
+ATG,Antigua and Barbuda,North America,Latin America and Caribbean,False,False,False,False,False
+ARG,Argentina,South America,Latin America and Caribbean,False,False,True,False,False
+ARM,Armenia,Asia,Asia,False,False,False,False,False
+ABW,Aruba,South America,Latin America and Caribbean,False,False,False,False,False
+AUS,Australia,Oceania,Oceania,False,True,True,False,False
+AUT,Austria,Europe,Europe,True,True,False,False,False
+AZE,Azerbaijan,Asia,Asia,False,False,False,False,False
+BHS,Bahamas,North America,Latin America and Caribbean,False,False,False,False,False
+BHR,Bahrain,Asia,Middle East,False,False,False,False,False
+BGD,Bangladesh,Asia,Asia,False,False,False,False,False
+BRB,Barbados,North America,Latin America and Caribbean,False,False,False,False,False
+BLR,Belarus,Europe,Europe,False,False,False,False,False
+BEL,Belgium,Europe,Europe,True,True,False,False,False
+BLZ,Belize,North America,Latin America and Caribbean,False,False,False,False,False
+BEN,Benin,Africa,Africa,False,False,False,False,False
+BTN,Bhutan,Asia,Asia,False,False,False,False,False
+BOL,Bolivia,South America,Latin America and Caribbean,False,False,False,False,False
+BIH,Bosnia Herzegovina,Europe,Europe,False,False,False,False,False
+BWA,Botswana,Africa,Africa,False,False,False,False,False
+BRA,Brazil,South America,Latin America and Caribbean,False,False,True,False,False
+BRN,Brunei Darussalam,Asia,Asia,False,False,False,False,True
+BGR,Bulgaria,Europe,Europe,True,False,False,False,False
+BFA,Burkina Faso,Africa,Africa,False,False,False,False,False
+BDI,Burundi,Africa,Africa,False,False,False,False,False
+CPV,Cabo Verde,Africa,Africa,False,False,False,False,False
+KHM,Cambodia,Asia,Asia,False,False,False,False,True
+CMR,Cameroon,Africa,Africa,False,False,False,False,False
+CAN,Canada,North America,North America,False,True,True,True,False
+CYM,Cayman Islands,North America,Latin America and Caribbean,False,False,False,False,False
+CAF,Central African Republic,Africa,Africa,False,False,False,False,False
+TCD,Chad,Africa,Africa,False,False,False,False,False
+CHL,Chile,South America,Latin America and Caribbean,False,True,False,False,False
+CHN,China,Asia,Asia,False,False,True,False,False
+COL,Colombia,South America,Latin America and Caribbean,False,True,False,False,False
+COM,Comoros,Africa,Africa,False,False,False,False,False
+COG,Congo,Africa,Africa,False,False,False,False,False
+COD,Congo (DRC),Africa,Africa,False,False,False,False,False
+COK,Cook Islands (the),Oceania,Oceania,False,False,False,False,False
+CRI,Costa Rica,North America,Latin America and Caribbean,False,True,False,False,False
+CIV,Cote d'Ivoire,Africa,Africa,False,False,False,False,False
+HRV,Croatia,Europe,Europe,True,False,False,False,False
+CUB,Cuba,North America,Latin America and Caribbean,False,False,False,False,False
+CYP,Cyprus,Europe,Europe,True,False,False,False,False
+CZE,Czechia,Europe,Europe,True,True,False,False,False
+DNK,Denmark,Europe,Europe,True,True,False,False,False
+DJI,Djibouti,Africa,Africa,False,False,False,False,False
+DMA,Dominica,North America,Latin America and Caribbean,False,False,False,False,False
+DOM,Dominican Republic,North America,Latin America and Caribbean,False,False,False,False,False
+ECU,Ecuador,South America,Latin America and Caribbean,False,False,False,False,False
+EGY,Egypt,Africa,Africa,False,False,False,False,False
+SLV,El Salvador,North America,Latin America and Caribbean,False,False,False,False,False
+GNQ,Equatorial Guinea,Africa,Africa,False,False,False,False,False
+ERI,Eritrea,Africa,Africa,False,False,False,False,False
+EST,Estonia,Europe,Europe,True,True,False,False,False
+SWZ,Eswatini,Africa,Africa,False,False,False,False,False
+ETH,Ethiopia,Africa,Africa,False,False,False,False,False
+FLK,Falkland Islands (Malvinas),South America,Latin America and Caribbean,False,False,False,False,False
+FRO,Faroe Islands,Europe,Europe,False,False,False,False,False
+FJI,Fiji,Oceania,Oceania,False,False,False,False,False
+FIN,Finland,Europe,Europe,True,True,False,False,False
+FRA,France,Europe,Europe,True,True,True,True,False
+GUF,French Guiana,South America,Latin America and Caribbean,False,False,False,False,False
+PYF,French Polynesia,Oceania,Oceania,False,False,False,False,False
+GAB,Gabon,Africa,Africa,False,False,False,False,False
+GMB,Gambia,Africa,Africa,False,False,False,False,False
+GEO,Georgia,Asia,Asia,False,False,False,False,False
+DEU,Germany,Europe,Europe,True,True,True,True,False
+GHA,Ghana,Africa,Africa,False,False,False,False,False
+GRC,Greece,Europe,Europe,True,True,False,False,False
+GRL,Greenland,North America,North America,False,False,False,False,False
+GRD,Grenada,North America,Latin America and Caribbean,False,False,False,False,False
+GLP,Guadeloupe,North America,Latin America and Caribbean,False,False,False,False,False
+GUM,Guam,Oceania,Oceania,False,False,False,False,False
+GTM,Guatemala,North America,Latin America and Caribbean,False,False,False,False,False
+GIN,Guinea,Africa,Africa,False,False,False,False,False
+GNB,Guinea-Bissau,Africa,Africa,False,False,False,False,False
+GUY,Guyana,South America,Latin America and Caribbean,False,False,False,False,False
+HTI,Haiti,North America,Latin America and Caribbean,False,False,False,False,False
+HND,Honduras,North America,Latin America and Caribbean,False,False,False,False,False
+HKG,Hong Kong (SAR of China),Asia,Asia,False,False,False,False,False
+HUN,Hungary,Europe,Europe,True,True,False,False,False
+ISL,Iceland,Europe,Europe,False,True,False,False,False
+IND,India,Asia,Asia,False,False,True,False,False
+IDN,Indonesia,Asia,Asia,False,False,True,False,True
+IRN,Iran,Asia,Middle East,False,False,False,False,False
+IRQ,Iraq,Asia,Middle East,False,False,False,False,False
+IRL,Ireland,Europe,Europe,True,True,False,False,False
+ISR,Israel,Asia,Middle East,False,True,False,False,False
+ITA,Italy,Europe,Europe,True,True,True,True,False
+JAM,Jamaica,North America,Latin America and Caribbean,False,False,False,False,False
+JPN,Japan,Asia,Asia,False,True,True,True,False
+JOR,Jordan,Asia,Middle East,False,False,False,False,False
+KAZ,Kazakhstan,Asia,Asia,False,False,False,False,False
+KEN,Kenya,Africa,Africa,False,False,False,False,False
+KIR,Kiribati,Oceania,Oceania,False,False,False,False,False
+XKX,Kosovo,Europe,Europe,False,False,False,False,False
+KWT,Kuwait,Asia,Middle East,False,False,False,False,False
+KGZ,Kyrgyzstan,Asia,Asia,False,False,False,False,False
+LAO,Lao PDR,Asia,Asia,False,False,False,False,True
+LVA,Latvia,Europe,Europe,True,True,False,False,False
+LBN,Lebanon,Asia,Middle East,False,False,False,False,False
+LSO,Lesotho,Africa,Africa,False,False,False,False,False
+LBR,Liberia,Africa,Africa,False,False,False,False,False
+LBY,Libya,Africa,Africa,False,False,False,False,False
+LTU,Lithuania,Europe,Europe,True,True,False,False,False
+LUX,Luxembourg,Europe,Europe,True,True,False,False,False
+MAC,Macao (SAR of China),Asia,Asia,False,False,False,False,False
+MDG,Madagascar,Africa,Africa,False,False,False,False,False
+MWI,Malawi,Africa,Africa,False,False,False,False,False
+MYS,Malaysia,Asia,Asia,False,False,False,False,True
+MDV,Maldives,Asia,Asia,False,False,False,False,False
+MLI,Mali,Africa,Africa,False,False,False,False,False
+MLT,Malta,Europe,Europe,True,False,False,False,False
+MTQ,Martinique,North America,Latin America and Caribbean,False,False,False,False,False
+MRT,Mauritania,Africa,Africa,False,False,False,False,False
+MUS,Mauritius,Africa,Africa,False,False,False,False,False
+MEX,Mexico,North America,Latin America and Caribbean,False,True,True,False,False
+MDA,Moldova,Europe,Europe,False,False,False,False,False
+MNG,Mongolia,Asia,Asia,False,False,False,False,False
+MNE,Montenegro,Europe,Europe,False,False,False,False,False
+MSR,Montserrat,North America,Latin America and Caribbean,False,False,False,False,False
+MAR,Morocco,Africa,Africa,False,False,False,False,False
+MOZ,Mozambique,Africa,Africa,False,False,False,False,False
+MMR,Myanmar,Asia,Asia,False,False,False,False,True
+NAM,Namibia,Africa,Africa,False,False,False,False,False
+NRU,Nauru,Oceania,Oceania,False,False,False,False,False
+NPL,Nepal,Asia,Asia,False,False,False,False,False
+NLD,Netherlands,Europe,Europe,True,True,False,False,False
+NCL,New Caledonia,Oceania,Oceania,False,False,False,False,False
+NZL,New Zealand,Oceania,Oceania,False,True,False,False,False
+NIC,Nicaragua,North America,Latin America and Caribbean,False,False,False,False,False
+NER,Niger,Africa,Africa,False,False,False,False,False
+NGA,Nigeria,Africa,Africa,False,False,False,False,False
+PRK,North Korea,Asia,Asia,False,False,False,False,False
+MKD,North Macedonia,Europe,Europe,False,False,False,False,False
+NOR,Norway,Europe,Europe,False,True,False,False,False
+OMN,Oman,Asia,Middle East,False,False,False,False,False
+PAK,Pakistan,Asia,Asia,False,False,False,False,False
+PSE,Palestine (State of),Asia,Middle East,False,False,False,False,False
+PAN,Panama,North America,Latin America and Caribbean,False,False,False,False,False
+PNG,Papua New Guinea,Oceania,Oceania,False,False,False,False,False
+PRY,Paraguay,South America,Latin America and Caribbean,False,False,False,False,False
+PER,Peru,South America,Latin America and Caribbean,False,False,False,False,False
+POL,Poland,Europe,Europe,True,True,False,False,False
+PRT,Portugal,Europe,Europe,True,True,False,False,False
+PRI,Puerto Rico,North America,Latin America and Caribbean,False,False,False,False,False
+QAT,Qatar,Asia,Middle East,False,False,False,False,False
+REU,Reunion,Africa,Africa,False,False,False,False,False
+ROU,Romania,Europe,Europe,True,False,False,False,False
+RUS,Russia,Europe,Europe,False,False,True,False,False
+RWA,Rwanda,Africa,Africa,False,False,False,False,False
+KNA,Saint Kitts and Nevis,North America,Latin America and Caribbean,False,False,False,False,False
+LCA,Saint Lucia,North America,Latin America and Caribbean,False,False,False,False,False
+SPM,Saint Pierre and Miquelon,North America,Latin America and Caribbean,False,False,False,False,False
+VCT,Saint Vincent and the Grenadines,North America,Latin America and Caribbean,False,False,False,False,False
+WSM,Samoa,Oceania,Oceania,False,False,False,False,False
+STP,Sao Tome and Principe,Africa,Africa,False,False,False,False,False
+SAU,Saudi Arabia,Asia,Middle East,False,False,True,False,False
+SEN,Senegal,Africa,Africa,False,False,False,False,False
+SRB,Serbia,Europe,Europe,False,False,False,False,False
+SYC,Seychelles,Africa,Africa,False,False,False,False,False
+SLE,Sierra Leone,Africa,Africa,False,False,False,False,False
+SGP,Singapore,Asia,Asia,False,False,False,False,True
+SVK,Slovakia,Europe,Europe,True,True,False,False,False
+SVN,Slovenia,Europe,Europe,True,True,False,False,False
+SLB,Solomon Islands,Oceania,Oceania,False,False,False,False,False
+SOM,Somalia,Africa,Africa,False,False,False,False,False
+ZAF,South Africa,Africa,Africa,False,False,True,False,False
+KOR,South Korea,Asia,Asia,False,True,True,False,False
+SSD,South Sudan,Africa,Africa,False,False,False,False,False
+ESP,Spain,Europe,Europe,True,True,False,False,False
+LKA,Sri Lanka,Asia,Asia,False,False,False,False,False
+SDN,Sudan,Africa,Africa,False,False,False,False,False
+SUR,Suriname,South America,Latin America and Caribbean,False,False,False,False,False
+SWE,Sweden,Europe,Europe,True,True,False,False,False
+CHE,Switzerland,Europe,Europe,False,True,False,False,False
+SYR,Syria,Asia,Middle East,False,False,False,False,False
+TWN,Taiwan (China),Asia,Asia,False,False,False,False,False
+TJK,Tajikistan,Asia,Asia,False,False,False,False,False
+TZA,Tanzania (the United Republic of),Africa,Africa,False,False,False,False,False
+THA,Thailand,Asia,Asia,False,False,False,False,True
+PHL,The Philippines,Asia,Asia,False,False,False,False,True
+TGO,Togo,Africa,Africa,False,False,False,False,False
+TON,Tonga,Oceania,Oceania,False,False,False,False,False
+TTO,Trinidad and Tobago,North America,Latin America and Caribbean,False,False,False,False,False
+TUN,Tunisia,Africa,Africa,False,False,False,False,False
+TKM,Turkmenistan,Asia,Asia,False,False,False,False,False
+TCA,Turks and Caicos Islands,North America,Latin America and Caribbean,False,False,False,False,False
+TUR,Türkiye,Asia,Europe,False,True,True,False,False
+UGA,Uganda,Africa,Africa,False,False,False,False,False
+UKR,Ukraine,Europe,Europe,False,False,False,False,False
+ARE,United Arab Emirates,Asia,Middle East,False,False,False,False,False
+GBR,United Kingdom,Europe,Europe,False,True,True,True,False
+USA,United States,North America,North America,False,True,True,True,False
+URY,Uruguay,South America,Latin America and Caribbean,False,False,False,False,False
+UZB,Uzbekistan,Asia,Asia,False,False,False,False,False
+VUT,Vanuatu,Oceania,Oceania,False,False,False,False,False
+VEN,Venezuela,South America,Latin America and Caribbean,False,False,False,False,False
+VNM,Viet Nam,Asia,Asia,False,False,False,False,True
+VGB,Virgin Islands (British),North America,Latin America and Caribbean,False,False,False,False,False
+VIR,Virgin Islands (U.S.),North America,Latin America and Caribbean,False,False,False,False,False
+YEM,Yemen,Asia,Middle East,False,False,False,False,False
+ZMB,Zambia,Africa,Africa,False,False,False,False,False
+ZWE,Zimbabwe,Africa,Africa,False,False,False,False,False

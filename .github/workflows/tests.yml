@@ -1,0 +1,22 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run the full pipeline (skips if the raw CSV is not committed)
+        run: |
+          if [ -f data/raw/release_generation_yearly_global.csv ]; then python run_pipeline.py --skip-figures; fi   # includes the HTML maps
+      - run: python -m pytest -q
+      - name: Keep the interactive maps as a downloadable artifact
+        if: ${{ hashFiles('docs/maps/index.html') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: world-maps
+          path: docs/maps/

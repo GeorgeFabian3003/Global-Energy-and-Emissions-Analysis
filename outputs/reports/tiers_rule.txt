@@ -1,0 +1,1 @@
+Leader: renewable_share >= 68.6; Laggard: <= 16.5; countries >= 1.0 TWh

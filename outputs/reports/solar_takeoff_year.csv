@@ -1,0 +1,193 @@
+iso_3_code,area,first_year_above
+ABW,Aruba,2014.0
+AFG,Afghanistan,2012.0
+AGO,Angola,2022.0
+ALB,Albania,2022.0
+ARE,United Arab Emirates,2019.0
+ARG,Argentina,2020.0
+ARM,Armenia,2020.0
+ASM,American Samoa,2015.0
+ATG,Antigua and Barbuda,2017.0
+AUS,Australia,2013.0
+AUT,Austria,2014.0
+AZE,Azerbaijan,2024.0
+BDI,Burundi,2019.0
+BEL,Belgium,2011.0
+BEN,Benin,2018.0
+BFA,Burkina Faso,2017.0
+BGD,Bangladesh,2023.0
+BGR,Bulgaria,2012.0
+BHR,Bahrain,
+BHS,Bahamas,2023.0
+BIH,Bosnia Herzegovina,2023.0
+BLR,Belarus,
+BLZ,Belize,2020.0
+BOL,Bolivia,2018.0
+BRA,Brazil,2019.0
+BRB,Barbados,2016.0
+BRN,Brunei Darussalam,
+BTN,Bhutan,
+BWA,Botswana,2024.0
+CAN,Canada,2023.0
+CHE,Switzerland,2014.0
+CHL,Chile,2015.0
+CHN,China,2016.0
+CIV,Cote d'Ivoire,2023.0
+CMR,Cameroon,2022.0
+COD,Congo (DRC),2024.0
+COG,Congo,
+COK,Cook Islands (the),2017.0
+COL,Colombia,2023.0
+CPV,Cabo Verde,2011.0
+CRI,Costa Rica,
+CUB,Cuba,2019.0
+CYM,Cayman Islands,2017.0
+CYP,Cyprus,2013.0
+CZE,Czechia,2011.0
+DEU,Germany,2009.0
+DJI,Djibouti,2017.0
+DNK,Denmark,2013.0
+DOM,Dominican Republic,2018.0
+DZA,Algeria,
+ECU,Ecuador,
+EGY,Egypt,2020.0
+ERI,Eritrea,2017.0
+ESP,Spain,2009.0
+EST,Estonia,2020.0
+ETH,Ethiopia,
+FIN,Finland,2024.0
+FJI,Fiji,2019.0
+FRA,France,2014.0
+GAB,Gabon,
+GBR,United Kingdom,2014.0
+GEO,Georgia,2023.0
+GHA,Ghana,2020.0
+GIN,Guinea,2020.0
+GMB,Gambia,2019.0
+GNB,Guinea-Bissau,2016.0
+GNQ,Equatorial Guinea,
+GRC,Greece,2011.0
+GRD,Grenada,2017.0
+GRL,Greenland,
+GTM,Guatemala,2015.0
+GUM,Guam,2015.0
+GUY,Guyana,2020.0
+HKG,Hong Kong (SAR of China),2024.0
+HND,Honduras,2015.0
+HRV,Croatia,2022.0
+HTI,Haiti,2019.0
+HUN,Hungary,2017.0
+IDN,Indonesia,
+IND,India,2017.0
+IRL,Ireland,2023.0
+IRN,Iran,
+IRQ,Iraq,
+ISL,Iceland,
+ISR,Israel,2014.0
+ITA,Italy,2011.0
+JAM,Jamaica,2018.0
+JOR,Jordan,2016.0
+JPN,Japan,2013.0
+KAZ,Kazakhstan,2020.0
+KEN,Kenya,2019.0
+KGZ,Kyrgyzstan,
+KHM,Cambodia,2019.0
+KIR,Kiribati,2015.0
+KNA,Saint Kitts and Nevis,2016.0
+KOR,South Korea,2017.0
+KWT,Kuwait,
+LAO,Lao PDR,
+LBN,Lebanon,2021.0
+LBR,Liberia,2021.0
+LBY,Libya,2023.0
+LCA,Saint Lucia,2018.0
+LKA,Sri Lanka,2017.0
+LSO,Lesotho,2023.0
+LTU,Lithuania,2013.0
+LUX,Luxembourg,2011.0
+LVA,Latvia,2022.0
+MAC,Macao (SAR of China),2020.0
+MAR,Morocco,2017.0
+MDA,Moldova,2023.0
+MDG,Madagascar,2018.0
+MDV,Maldives,2014.0
+MEX,Mexico,2019.0
+MKD,North Macedonia,2022.0
+MLI,Mali,2020.0
+MLT,Malta,2013.0
+MMR,Myanmar,2020.0
+MNG,Mongolia,2019.0
+MOZ,Mozambique,2023.0
+MRT,Mauritania,2013.0
+MSR,Montserrat,2021.0
+MUS,Mauritius,2017.0
+MWI,Malawi,2020.0
+MYS,Malaysia,2020.0
+NAM,Namibia,2013.0
+NCL,New Caledonia,2018.0
+NER,Niger,2014.0
+NGA,Nigeria,2021.0
+NIC,Nicaragua,2020.0
+NLD,Netherlands,2015.0
+NOR,Norway,
+NPL,Nepal,2018.0
+NRU,Nauru,2016.0
+NZL,New Zealand,2024.0
+OMN,Oman,2020.0
+PAK,Pakistan,2019.0
+PAN,Panama,2017.0
+PER,Peru,2018.0
+PHL,The Philippines,2016.0
+PNG,Papua New Guinea,
+POL,Poland,2020.0
+PRI,Puerto Rico,2018.0
+PRK,North Korea,
+PRT,Portugal,2014.0
+PRY,Paraguay,
+PSE,Palestine (State of),2015.0
+PYF,French Polynesia,2011.0
+QAT,Qatar,2022.0
+ROU,Romania,2014.0
+RUS,Russia,
+RWA,Rwanda,2015.0
+SAU,Saudi Arabia,2024.0
+SDN,Sudan,2021.0
+SEN,Senegal,2017.0
+SGP,Singapore,2022.0
+SLB,Solomon Islands,2015.0
+SLE,Sierra Leone,2019.0
+SLV,El Salvador,2017.0
+SOM,Somalia,2016.0
+SRB,Serbia,
+SUR,Suriname,2024.0
+SVK,Slovakia,2011.0
+SVN,Slovenia,2012.0
+SWE,Sweden,2022.0
+SWZ,Eswatini,2021.0
+SYC,Seychelles,2019.0
+SYR,Syria,2022.0
+TCA,Turks and Caicos Islands,2021.0
+TCD,Chad,2019.0
+TGO,Togo,2018.0
+THA,Thailand,2014.0
+TJK,Tajikistan,
+TKM,Turkmenistan,
+TON,Tonga,2017.0
+TTO,Trinidad and Tobago,
+TUN,Tunisia,2021.0
+TUR,Türkiye,2018.0
+TWN,Taiwan (China),2019.0
+TZA,Tanzania (the United Republic of),2019.0
+UGA,Uganda,2016.0
+URY,Uruguay,2016.0
+USA,United States,2016.0
+UZB,Uzbekistan,2023.0
+VCT,Saint Vincent and the Grenadines,2015.0
+VEN,Venezuela,
+VNM,Viet Nam,2019.0
+WSM,Samoa,2015.0
+XKX,Kosovo,
+YEM,Yemen,2015.0
+ZAF,South Africa,2016.0
+ZMB,Zambia,2023.0
+ZWE,Zimbabwe,2022.0
