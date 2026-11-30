@@ -7,12 +7,6 @@ decomposition, convergence, structural-change and anomaly analysis**, interactiv
 
 Developed and tested in **Google Colab**; every script, notebook, output and document is in this repository.
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-username>/global-electricity-analysis/blob/main/notebooks/00_run_full_pipeline.ipynb)
-*(replace `<your-username>` after you push the repository)*
-
-**Live pages (after enabling GitHub Pages, see below):** `https://<your-username>.github.io/global-electricity-analysis/`
-(dashboard: `dashboard.html`; maps: `maps/`).
-
 ## Questions
 1. Which countries added the most solar and wind between 2015 and 2024?
 2. How different is Africa's electricity mix from the rest of the world?
@@ -24,7 +18,7 @@ Developed and tested in **Google Colab**; every script, notebook, output and doc
 
 ## Quick start
 
-**Google Colab (no install):** open `COLAB_02_START_HERE_advanced_all_in_one.ipynb` (it writes every file, asks for the CSV,
+**Google Colab (no install):** open `Global Energy Analysis (In Google Colab).ipynb` (it writes every file, asks for the CSV,
 runs the pipeline, runs the tests, shows the maps and builds a GitHub zip), or open `notebooks/00_run_full_pipeline.ipynb`
 after cloning the repository.
 
